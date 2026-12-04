@@ -1,0 +1,14 @@
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>AI Web Application</h2>
+        <p>Enter the SGD value to predict the DBS share price</p>
+        <form action="/prediction" method="post">
+            <input type="number" step="any" name="q" placeholder="SGD exchange rate, e.g. 1.30" required>
+            <button type="submit">Predict</button>
+        </form>
+    </div>
+</body>
